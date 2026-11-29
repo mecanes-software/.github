@@ -1,15 +1,28 @@
 # Mecanes Software
 
-Logiciels métier, outils pour développeurs et plugins Unreal Engine conçus pour simplifier le travail et accélérer la production.
+**Developer Tools & Custom Software**
 
-## Projets publics
+> Focused software that removes repetitive work and helps teams build faster.
 
-- [Plugin Builder](https://github.com/mecanes-software/plugin-builder) — Automatisation de la création, de l'organisation et de l'export de plugins Unreal Engine.
-- [Free Launcher](https://github.com/mecanes-software/free-launcher) — Un lanceur de jeux léger et configurable pour Windows.
-- [Free Launcher Builder](https://github.com/mecanes-software/free-launcher-builder) — Un outil Windows pour configurer et générer un lanceur autonome.
+## What we build
 
-## Découvrir
+- Custom business software and internal tools
+- Unreal Engine plugins and developer utilities
+- Desktop tools, automation and integrations
 
-- [Logiciels sur mesure](https://www.mecanes.fr/software)
-- [Documentation](https://docs.mecanes.fr)
-- [Site MECANES](https://www.mecanes.fr)
+## Selected work
+
+- [Plugin Builder](https://github.com/mecanes-software/plugin-builder) — Automated creation, packaging and export of Unreal Engine plugins.
+- [Free Launcher](https://github.com/mecanes-software/free-launcher) — A lightweight, configurable Windows game launcher.
+- [Free Launcher Builder](https://github.com/mecanes-software/free-launcher-builder) — A Windows tool for generating standalone launchers.
+
+## Connect
+
+- Website: https://www.mecanes.fr/software
+- Documentation: https://docs.mecanes.fr
+- Email: contact@mecanes.fr
+
+## MECANES ecosystem
+
+- [Mecanes App](https://github.com/mecanes-app) — Mobile and web applications.
+- [Mecanes Entertainment](https://github.com/mecanes-entertainment) — Games and interactive experiences.
